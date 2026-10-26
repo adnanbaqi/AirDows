@@ -1,0 +1,8 @@
+/.work/
+/Core/target/
+/Installer/Dependencies.zip
+/Release/*.exe
+/Release/*.zip
+/Release/SHA256SUMS.txt
+__pycache__/
+*.pyc

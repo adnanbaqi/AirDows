@@ -1,0 +1,8 @@
+Installer/runtime/** -text
+Installer/Libraries/** -text
+*.sig -text
+*.der -text
+*.bin -text
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.inf text eol=crlf
