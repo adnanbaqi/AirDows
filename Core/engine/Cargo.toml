@@ -1,0 +1,18 @@
+# Modified by the AirDows project on 2026-12-25 for the Windows release.
+[package]
+name = "airdows-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+airdows-airdrop = { path = "../crates/airdows-airdrop" }
+airdows-service = { path = "../crates/airdows-service" }
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+hex.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
