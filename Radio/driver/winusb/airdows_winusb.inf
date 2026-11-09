@@ -1,0 +1,55 @@
+; SPDX-License-Identifier: MIT
+; Modified by the AirDows project on 2026-12-25 for the Windows release.
+; WinUSB binding for the USB Wi-Fi adapters airdows's radios drive over
+; libusb: the TP-Link RTL8832CU (2357:0150, C8852C die) and the Realtek
+; RTL8821CU (0BDA:C820, MI_02 WLAN function, Jaguar2 C8821C). The function driver
+; is the system WinUSB (winusb.sys) through Include/Needs of the inbox
+; winusb.inf, so this package ships no binary of its own, only this INF and
+; its catalog. Matches only the generic USB ID (no REV/interface suffix),
+; which ranks below the vendor's own driver, so adding it takes over nothing:
+; AirDowsService (or scripts\take-card.ps1) binds it explicitly. The fixed
+; DeviceInterfaceGUIDs entry is the device interface libusb's WinUSB backend
+; opens; the radio daemon reaches the adapter with libusb_open_device_with_vid_pid.
+
+[Version]
+Signature   = "$Windows NT$"
+Class       = USBDevice
+ClassGuid   = {88BAE032-5A81-49f0-BC3D-A4FF138216D6}
+Provider    = %Provider%
+CatalogFile = airdows_winusb.cat
+DriverVer   = 11/16/2026,0.1.0.0
+PnpLockdown = 1
+
+[Manufacturer]
+%Provider% = Models, NTamd64.10.0...19041
+
+[Models.NTamd64.10.0...19041]
+%DeviceDesc% = WinUSB_Install, USB\VID_2357&PID_0150
+; RTL8821CU is a composite device: the Wi-Fi function is USB interface 2 (MI_02).
+%DeviceDesc8821CU% = WinUSB_Install, USB\VID_0BDA&PID_C820&MI_02
+; RTL8811CU is a single-function Wi-Fi device (no Bluetooth interface): the whole device.
+%DeviceDesc8811CU% = WinUSB_Install, USB\VID_0BDA&PID_C811
+
+[WinUSB_Install.NT]
+Include = winusb.inf
+Needs   = winusb.NT
+
+[WinUSB_Install.NT.HW]
+Include = winusb.inf
+Needs   = winusb.NT.HW
+AddReg  = WinUSB_HwAddReg
+
+[WinUSB_HwAddReg]
+; The device interface libusb's WinUSB backend enumerates and opens. A fixed
+; GUID (REG_MULTI_SZ), as a standard WinUSB device INF registers it.
+HKR,,DeviceInterfaceGUIDs,0x00010000,"{F1524FB8-F010-49B1-908D-EAAEF1A5261C}"
+
+[WinUSB_Install.NT.Services]
+Include = winusb.inf
+Needs   = winusb.NT.Services
+
+[Strings]
+Provider   = "winairdrop project"
+DeviceDesc = "TP-Link RTL8832CU Wi-Fi user-space radio (airdows WinUSB)"
+DeviceDesc8821CU = "Realtek RTL8821CU Wi-Fi user-space radio (airdows WinUSB, MI_02)"
+DeviceDesc8811CU = "Realtek RTL8811CU Wi-Fi user-space radio (airdows WinUSB)"
