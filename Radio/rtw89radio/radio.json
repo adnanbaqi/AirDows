@@ -1,0 +1,20 @@
+{
+  "_modification": "Modified by the AirDows project on 2026-12-25 for the Windows release.",
+  "api": 1,
+  "id": "airdows-rtw89radio",
+  "name": "Realtek RTL8922AE (rtw89radio)",
+  "version": "2.9.5",
+  "author": "airdows",
+  "exe": "airdows-radio-rtw89.exe",
+  "stop": "quit-check-exit",
+  "grammar": "realtek",
+  "capabilities": {
+    "concurrentWifi": false,
+    "highThroughput": true,
+    "structuredEvents": false
+  },
+  "adapters": [
+    { "bus": "pcie", "vendorId": "10EC", "deviceId": "8922", "vendorName": "Realtek", "familyName": "RTL8922AE", "vendorProviderPatterns": ["Realtek"], "minBarBytes": "0x100000" },
+    { "bus": "pcie", "vendorId": "10EC", "deviceId": "892B", "vendorName": "Realtek", "familyName": "RTL8922AE-VS", "vendorProviderPatterns": ["Realtek"], "minBarBytes": "0x100000" }
+  ]
+}
