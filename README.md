@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./App/Logo.png" alt="AirDows logo" width="144">
+
 <h1>AirDows</h1>
 
 <p><b>Windows to iPhone, iPad and Mac</b></p>
@@ -16,6 +18,7 @@
 <a href="#install-or-upgrade">Install</a> ·
 <a href="#use-your-existing-wi-fi">Wi-Fi sharing</a> ·
 <a href="#native-airdrop">Native AirDrop</a> ·
+<a href="#architecture">Architecture</a> ·
 <a href="#security">Security</a> ·
 <a href="#test-and-build">Build</a>
 </p>
@@ -115,6 +118,12 @@ Close the main window to continue listening in the tray. An interactive Windows 
 If Wi-Fi does not return, quit AirDows and use **Start → AirDows → Restore Windows Wi-Fi**. This can disable the service. Uninstall retains received files, the local identity, and possibly shared TAP components, logs and service settings.
 
 </details>
+
+## Architecture
+
+![AirDows architecture showing the C# and WPF client, transfer protocols, Rust Windows service and seven Wi-Fi radio backends](./AirDows-Architecture.png)
+
+Native AirDrop uses the Windows service and a supported radio backend. Browser sharing uses your existing network connection and works without the native service.
 
 ## Security
 
