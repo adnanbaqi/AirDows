@@ -1,0 +1,23 @@
+# Modified by the AirDows project on 2026-12-25 for the Windows release.
+[package]
+name = "airdows-transfer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+rand = "0.8"
+hex.workspace = true
+regex.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+tempfile.workspace = true
+tokio.workspace = true
+unicode-normalization = "0.1"
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys.workspace = true
+

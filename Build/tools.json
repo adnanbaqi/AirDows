@@ -1,0 +1,58 @@
+{
+  "rustc.tar.xz": [
+    "https://static.rust-lang.org/dist/2026-12-24/rustc-1.101.0-x86_64-pc-windows-gnu.tar.xz",
+    "c6014908d7ac053a3255c2dc84b2e5ca610f025e2e2fde61ee355d207847a790"
+  ],
+  "rust-std.tar.xz": [
+    "https://static.rust-lang.org/dist/2026-12-24/rust-std-1.101.0-x86_64-pc-windows-gnu.tar.xz",
+    "5ea6ae34ad54afa4a0c1a754777b1158672b4dba4e6f903f50c8e4d4616b306d"
+  ],
+  "cargo.tar.xz": [
+    "https://static.rust-lang.org/dist/2026-12-24/cargo-1.101.0-x86_64-pc-windows-gnu.tar.xz",
+    "df31a4240697a3b3adb281080b880a2077d35de599e3f8810130a07efcae01e3"
+  ],
+  "rust-mingw.tar.xz": [
+    "https://static.rust-lang.org/dist/2026-12-24/rust-mingw-1.101.0-x86_64-pc-windows-gnu.tar.xz",
+    "e7c3d3faa0fe5a80b1b8014e9b27ec1a91af83793c10e0320833164939bd989a"
+  ],
+  "gcc.7z.exe": [
+    "https://github.com/skeeto/w64devkit/releases/download/v2.12.1/w64devkit-x64-2.12.1.7z.exe",
+    "4b83a2d99084cd47a63d7845cfcf6cb21423a2b941ef59f7b17d152d82e3333a"
+  ],
+  "Microsoft.VC.14.44.17.14.ASAN.Headers.base.vsix": [
+    "https://download.visualstudio.microsoft.com/download/pr/67cf767c-5e71-47c2-a54a-cd5631e28942/f07d0d646b4959c36f29f3e6acef785d03cf9fb3165cdfa20318ed38cd4d7077/Microsoft.VC.14.44.17.14.ASAN.Headers.base.vsix",
+    "f07d0d646b4959c36f29f3e6acef785d03cf9fb3165cdfa20318ed38cd4d7077"
+  ],
+  "Microsoft.VC.14.44.17.14.CRT.Headers.base.vsix": [
+    "https://download.visualstudio.microsoft.com/download/pr/c610cd8c-801b-44b8-a80a-82cc382aeb43/852382a9aa73502b7849c1bcadfb603ba7175c4e8b60e6aba03c7de711d4ece5/Microsoft.VC.14.44.17.14.CRT.Headers.base.vsix",
+    "852382a9aa73502b7849c1bcadfb603ba7175c4e8b60e6aba03c7de711d4ece5"
+  ],
+  "Microsoft.VC.14.44.17.14.CRT.x64.Desktop.base.vsix": [
+    "https://download.visualstudio.microsoft.com/download/pr/67cf767c-5e71-47c2-a54a-cd5631e28942/f01f701a7bcd9587a340898c851424f6a52bb913a70c185ff0d5bf0288c5831a/Microsoft.VC.14.44.17.14.CRT.x64.Desktop.base.vsix",
+    "f01f701a7bcd9587a340898c851424f6a52bb913a70c185ff0d5bf0288c5831a"
+  ],
+  "Microsoft.VC.14.44.17.14.CRT.x64.OneCore.Desktop.base.vsix": [
+    "https://download.visualstudio.microsoft.com/download/pr/67cf767c-5e71-47c2-a54a-cd5631e28942/50d68caa9bba363d6209bf5fc8a572f013c9f370f6e203f36f04e3d84f5083ca/Microsoft.VC.14.44.17.14.CRT.x64.OneCore.Desktop.base.vsix",
+    "50d68caa9bba363d6209bf5fc8a572f013c9f370f6e203f36f04e3d84f5083ca"
+  ],
+  "Microsoft.VC.14.44.17.14.Tools.HostX64.TargetX64.base.vsix": [
+    "https://download.visualstudio.microsoft.com/download/pr/68398668-2749-47a9-a7be-0f777acfa4bf/fb0eb9097fcac86ae264917fa543aecb6ab88c6656f29d912de56bfde802c541/Microsoft.VC.14.44.17.14.Tools.HostX64.TargetX64.base.vsix",
+    "fb0eb9097fcac86ae264917fa543aecb6ab88c6656f29d912de56bfde802c541"
+  ],
+  "Microsoft.VC.14.44.17.14.Tools.HostX64.TargetX64.Res.base.vsix": [
+    "https://download.visualstudio.microsoft.com/download/pr/68398668-2749-47a9-a7be-0f777acfa4bf/aa79883c5534acad5f506f66a6e4f40c0a1f89b6867c3733d82583c34d7f0b30/Microsoft.VC.14.44.17.14.Tools.HostX64.TargetX64.Res.base.enu.vsix",
+    "aa79883c5534acad5f506f66a6e4f40c0a1f89b6867c3733d82583c34d7f0b30"
+  ],
+  "microsoft.windows.sdk.cpp.zip": [
+    "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.cpp/10.0.26100.8249/microsoft.windows.sdk.cpp.10.0.26100.8249.nupkg",
+    "f8787b2f6678164ae789bdca6247e696c2a0f529a39ceb969d6ef3d69a987131"
+  ],
+  "microsoft.windows.sdk.cpp.x64.zip": [
+    "https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.cpp.x64/10.0.26100.8249/microsoft.windows.sdk.cpp.x64.10.0.26100.8249.nupkg",
+    "dba411916afdd47c99fecdf7d5558df7679d291dc338746590ae9adf5fd0511b"
+  ],
+  "wdk.zip": [
+    "https://api.nuget.org/v3-flatcontainer/microsoft.windows.wdk.x64/10.0.26100.6584/microsoft.windows.wdk.x64.10.0.26100.6584.nupkg",
+    "c393d03dfb640b5c92f546b32f6770ef68cd3aaf691956e7d66d8e2c28a1b55e"
+  ]
+}

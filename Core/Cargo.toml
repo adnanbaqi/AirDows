@@ -1,0 +1,62 @@
+# Modified by the AirDows project on 2026-12-25 for the Windows release.
+[workspace]
+resolver = "2"
+members = [
+    "crates/airdows-service",
+    "crates/airdows-contracts",
+    "crates/airdows-airdrop",
+    "crates/airdows-appleid-tpm",
+    "crates/airdows-transfer",
+    "engine",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "GPL-2.0-only"
+
+[profile.release]
+lto = false
+strip = "symbols"
+codegen-units = 16
+# Keep the default panic = "unwind" for std::panic::catch_unwind in airdows-service/src/card.rs.
+
+[workspace.dependencies]
+base64 = "0.22"
+hex = "0.4"
+p256 = { version = "0.13", features = ["ecdsa", "pkcs8"] }
+regex = "1.11"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+tempfile = "3.14"
+thiserror = "2.0"
+tokio = { version = "1.43", features = [
+    "fs", "io-util", "macros", "net", "process", "rt", "rt-multi-thread", "signal", "sync", "time",
+] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+uuid = { version = "1.11", features = ["v4", "serde"] }
+windows-service = "0.7"
+windows-sys = { version = "0.59", features = [
+    "Win32_Devices_DeviceAndDriverInstallation",
+    "Win32_Foundation",
+    "Win32_Globalization",
+    "Win32_NetworkManagement_IpHelper",
+    "Win32_NetworkManagement_Ndis",
+    "Win32_Networking_WinSock",
+    "Win32_Security",
+    "Win32_Security_Authorization",
+    "Win32_Security_Cryptography",
+    "Win32_Storage_FileSystem",
+    "Win32_System_Diagnostics_ToolHelp",
+    "Win32_System_IO",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Pipes",
+    "Win32_System_Registry",
+    "Win32_System_SystemInformation",
+    "Win32_System_Threading",
+] }
+
+airdows-contracts = { path = "crates/airdows-contracts" }
+airdows-transfer = { path = "crates/airdows-transfer" }

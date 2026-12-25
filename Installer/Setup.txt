@@ -1,0 +1,59 @@
+AirDows 1.2.0 for Windows
+=========================
+
+File sharing between your Windows PC and Apple devices
+
+AirDows shares files over your local Wi-Fi network through Safari. On PCs with a compatible wireless radio, it also supports native AirDrop.
+
+
+SHARING OPTIONS
+---------------
+
+Share over Wi-Fi works through Safari on a trusted local network, including 2.4 GHz networks. It is available even without a compatible AirDrop radio.
+
+Native AirDrop is enabled during setup when a compatible radio is detected. It starts paused, and turning it on may interrupt your Wi-Fi connection.
+
+
+INSTALLATION
+------------
+
+AirDows 1.2.0 requires a fresh installation. Quit and uninstall any older version first. This release uses its own settings and adapter names.
+
+Administrator access is required, and Windows may ask you to allow local network access.
+
+With a compatible radio, setup installs:
+
+  - A locally trusted signing certificate
+  - A Wi-Fi driver package and virtual adapter
+  - A Windows service
+  - Two inbound AirDrop firewall rules
+
+Setup may download additional firmware, as well as TAP-Windows from OpenVPN if needed. If Windows cannot sign the driver locally, install the Windows SDK Signing Tools from Microsoft and run setup again.
+
+Without a compatible radio, setup skips these system changes and the app offers Wi-Fi sharing.
+
+
+SECURITY
+--------
+
+Wi-Fi sharing uses unencrypted HTTP, so file contents and filenames can be visible to others on the network. Use it only on networks you trust, and keep your sharing link private.
+
+
+RECOVERY
+--------
+
+Keep your manufacturer's Wi-Fi driver available offline before using native AirDrop. To restore normal Wi-Fi, quit AirDows and run "Restore Windows Wi-Fi" from the Start menu.
+
+
+LICENSE AND SOURCE
+------------------
+
+Modified by the AirDows project on 2026-12-25. You may copy, modify and redistribute AirDows under the GNU GPL version 2 only. AirDows comes without warranty.
+
+See LICENSE, THIRD-PARTY-NOTICES.md and runtime\licenses for terms and credits. The matching source code and build scripts are provided in AirDows-1.2.0-source.zip on the same GitHub release.
+
+AirDows is an independent project and is not affiliated with or endorsed by Apple Inc. AirDrop and Safari are trademarks of Apple Inc.
+
+
+
+Ay3000.
